@@ -1,0 +1,4 @@
+MarketDuck | Beyond the Random Walk.
+Synthetic controls only | 1000 returns | 999 shuffles
+Independent   lag-1 absolute correlation -0.055   p=0.949
+Clustered     lag-1 absolute correlation +0.313   p=0.001
